@@ -1,0 +1,56 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2412                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    arch        "LSB;label=32;scalar=64";
+    class       dictionary;
+    location    "600/uniform/functionObjects";
+    object      functionObjectProperties;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+cdf7e925f5746741c316f5fbcf39ad0dfca90775
+{
+    probes
+    {
+        scalar
+        {
+            average(p)      -2.805806775812361e-08;
+            min(p)          -9.140828600442524e-08;
+            max(p)          9.856087723604648e-08;
+        }
+        label
+        {
+            size(p)         8;
+            size(U)         8;
+        }
+        vector
+        {
+            average(U)      ( 0.000314012 -3.25234e-06 4.89462e-22 );
+            min(U)          ( -1.23423e-05 -0.000188782 -1.46364e-25 );
+            max(U)          ( 0.000533233 0.000188952 3.70504e-21 );
+        }
+    }
+}
+
+surfaces
+{
+    p
+    {
+        file            "<case>/postProcessing/surfaces/600/zNormal.vtp";
+    }
+    U
+    {
+        file            "<case>/postProcessing/surfaces/600/zNormal.vtp";
+    }
+}
+
+
+// ************************************************************************* //

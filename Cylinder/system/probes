@@ -1,0 +1,31 @@
+probes
+{
+    type            probes;
+    libs            ("libsampling.so");
+
+    // Name of the directory for probe data
+    name            probes;
+
+    // Write at same frequency as fields
+    writeControl    timeStep;
+    writeInterval   1;
+
+fields (
+        p
+        U
+       );
+
+probeLocations
+(
+ 
+(0.0 2.5 0.0)
+(0.0 -2.5 0.0)
+(-2.5 0.0 0.0)
+(2.5 0.0 0.0)
+(1.77 1.77 0.0)
+(1.77 -1.77 0.0)
+(-1.77 1.77 0.0)
+(-1.77 -1.77 0.0)
+
+);
+}
